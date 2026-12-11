@@ -101,9 +101,7 @@ void Error_Handler(void);
 
 /* USER CODE BEGIN Private defines */
 
-/* USER CODE BEGIN Private defines */
-
-// Analog bemenet (ADC1_IN3)
+// Pulse sensor analog input: PA3 / ADC1_IN3 (board A0 on this setup)
 #define Sensor_Pin GPIO_PIN_3
 #define Sensor_GPIO_Port GPIOA
 
